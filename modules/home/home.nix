@@ -11,7 +11,7 @@
   home.homeDirectory = "/home/lucas";
 
   # The home.stateVersion option does not have a default and must be set
-  home.stateVersion = "26.05";
+  home.stateVersion = "26.11";
 
   # git config
   programs.git = {

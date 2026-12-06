@@ -96,7 +96,7 @@
     pkgs.gnome-disk-utility
     pkgs.openvpn
     pkgs.remmina # remote desktop
-    pkgs.claude-code
+    pkgs-unstable.claude-code
     pkgs.libwebp
     # pkgs.anydesk
     pkgs.zoom-us
@@ -107,7 +107,7 @@
     pkgs.btop
     pkgs.wget
     pkgs.inetutils # includes telnet
-    pkgs.jetbrains.clion
+    # pkgs.clion
     pkgs.rerun
     pkgs.popsicle # used to flash usb (alternative to rufus/balena etcher)
     pkgs.pavucontrol # audio control
