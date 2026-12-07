@@ -19,6 +19,7 @@ end
 
 hl.bind(g.mainMod .. " + T", hl.dsp.exec_cmd(g.terminal))
 hl.bind(g.mainMod .. " + S", hl.dsp.exec_cmd(g.menu))
+hl.bind(g.mainMod .. " + G", hl.dsp.exec_cmd(g.grabber))
 hl.bind(g.mainMod .. " + E", hl.dsp.exec_cmd(g.fileManager))
 hl.bind(g.mainMod .. " + B", hl.dsp.exec_cmd(g.browser))
 hl.bind(g.mainMod .. " + ESCAPE", hl.dsp.window.close())
