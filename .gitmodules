@@ -3,7 +3,7 @@
 	url = https://github.com/newmanls/rofi-themes-collection.git
 [submodule "assets/submodules/kanata_config"]
 	path = assets/dotconfig/kanata
-	url = git@github.com:lucaSartore/IT-ProgrammingLayout.git
+	url = ssh://git@github.com/lucaSartore/IT-ProgrammingLayout.git
 [submodule "assets/submodules/nvim"]
 	path = assets/dotconfig/nvim
-	url = git@github.com:lucaSartore/nvim.git
+	url = ssh://git@github.com/lucaSartore/nvim.git
