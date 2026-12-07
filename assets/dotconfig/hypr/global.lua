@@ -1,6 +1,6 @@
 return {
-  terminal    = "ghostty",
-  fileManager  = "dolphin",
+  terminal     = "ghostty",
+  fileManager  = "luciole",
   browser      = "google-chrome-stable",
   menu         = "noctalia msg panel-toggle launcher",
   grabber      = "noctalia msg panel-toggle launcher /win",

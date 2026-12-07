@@ -27,6 +27,8 @@
       url = "github:noctalia-dev/noctalia";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    
+    luciole.url = "github:noctalia-dev/luciole";
 
   };
 

@@ -3,6 +3,7 @@
 
   imports = [ 
     ./hyprland.home.noctalia.nix
+    ./hyprland.home.luciole.nix
     ./hyprland.home.nix
     ./home.mimeapps.nix
   ];
