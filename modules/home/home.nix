@@ -2,7 +2,7 @@
 {
 
   imports = [ 
-    ./hyprland.home.noctilia.nix
+    ./hyprland.home.noctalia.nix
     ./hyprland.home.nix
     ./home.mimeapps.nix
   ];
