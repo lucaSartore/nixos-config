@@ -1,6 +1,5 @@
-{ lib, configName, ... }:
+{ lib, system-config, ... }:
 let
-  isLaptop = lib.hasInfix "laptop" configName;
   centerWidgets = [
     "clock"
   ];
@@ -12,16 +11,16 @@ let
     "netstat"
   ];
 
-  rightWidgets = lib.optionals isLaptop [
-    "bluetooth"
-    "battery"
-  ] ++ [
-    "weather"
-    "network"
-    "volume"
-    "systray"
-    "notifications"
-  ];
+  rightWidgets =
+    lib.optionals system-config.has-bluetooth [ "bluetooth" ] ++
+    lib.optionals system-config.has-battery [ "battery" ] ++
+    [
+      "weather"
+      "network"
+      "volume"
+      "systray"
+      "notifications"
+    ];
 in
 {
   services.wayle = {
@@ -62,7 +61,7 @@ in
         monitor = "DP-1";
       };
       styling = {
-        scale = if isLaptop then 0.75 else 1.0;
+        scale = if system-config.has-small-screen then 0.75 else 1.0;
         # one dark
         palette = {
           blue = "#56b6c2";

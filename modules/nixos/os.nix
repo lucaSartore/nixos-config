@@ -1,4 +1,4 @@
-{ config, pkgs, pkgs-unstable, lib, inputs, ... }:
+{ config, pkgs, pkgs-unstable, lib, inputs, system-config, ... }:
 
 {
 
@@ -165,8 +165,5 @@
   services.udisks2.enable = true;
   security.polkit.enable = true;
 
-
-  # NEVER CHANGE THIS, EVEN IF SISTEM IS UPDATED
-  # Or perhaps read the docs before changing it
-  system.stateVersion = "25.05";
+  system.stateVersion = system-config.state-version;
 }

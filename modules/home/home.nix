@@ -1,4 +1,4 @@
-{ config, ... }: 
+{ config, system-config, ... }: 
 {
 
   imports = [ 
@@ -10,8 +10,7 @@
   home.username = "lucas";
   home.homeDirectory = "/home/lucas";
 
-  # The home.stateVersion option does not have a default and must be set
-  home.stateVersion = "26.11";
+  home.stateVersion = system-config.state-version;
 
   # git config
   programs.git = {
