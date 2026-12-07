@@ -1,4 +1,4 @@
-{ inputs, pkgs, ... }:
+{ config, inputs, pkgs, ... }:
 {
   gtk = {
     enable = true;
@@ -12,6 +12,7 @@
       gtk-application-prefer-dark-theme = 1;
       "gtk-cursor-theme-name" = "Bibata-Modern-Classic";
     };
+    gtk4.theme = config.gtk.theme;
     gtk4.extraConfig = {
       gtk-application-prefer-dark-theme = 1;
       Settings = ''
@@ -22,6 +23,7 @@
 
   # custom cursor icon instead of hyprland's one
   home.pointerCursor = {
+    enable = true;
     gtk.enable = true;
     x11.enable = true;
     package = pkgs.bibata-cursors;

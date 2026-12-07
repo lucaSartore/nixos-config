@@ -123,7 +123,7 @@
     # mypkgs.sql.dev
 
     # Office and other programs
-    pkgs.libreoffice-qt6-fresh
+    pkgs.libreoffice-qt-stable
     pkgs.onlyoffice-desktopeditors
     pkgs.xournalpp
     pkgs.rnote
