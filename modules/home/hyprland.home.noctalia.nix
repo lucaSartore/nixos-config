@@ -69,6 +69,10 @@ in
       theme = {
         community_palette = "One Dark Warmer";
         source = "community";
+        templates = {
+          enable_builtin_templates = true;
+          builtin_ids = [ "luciole" ];
+        };
       };
 
       wallpaper = {
