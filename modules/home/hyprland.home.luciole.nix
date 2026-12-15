@@ -2,6 +2,10 @@
 {
   imports = [ inputs.luciole.homeModules.default ];
 
+  gtk.gtk3.bookmarks = [
+    "file:///mnt/truenas Nas"
+  ];
+
   programs.luciole = {
     enable = true;
     settings = {
