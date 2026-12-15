@@ -18,16 +18,15 @@ in
         main = {
           start = [
             "control-center"
-            "launcher"
             "workspaces"
             "cpu"
             "ram"
             "network_rx"
             "network_tx"
           ];
-          center = [ "taskbar" ];
+          center = [ "date" ];
           end = [
-            "date"
+            
             "weather"
             "media"
             "network"
@@ -38,6 +37,7 @@ in
             "tray"
             "clipboard"
             "notifications"
+            "taskbar"
           ];
           margin_ends = 0;
           radius = 0;
@@ -82,7 +82,8 @@ in
           show_cpu_cores = true;
           show_value = false;
         };
-        date.format = "{:%a %d %b %H:%M}";
+        date.format = "{:%a %d %b %H:%M:%S}";
+        weather.show_condition = false;
         media = {
           album_art_only = true;
           hide_when_no_media = true;
